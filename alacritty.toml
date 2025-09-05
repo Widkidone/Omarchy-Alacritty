@@ -1,0 +1,48 @@
+# ------------------------------------------------------------------
+# Base configuration – feel free to add more settings (colors, etc.)
+# ------------------------------------------------------------------
+
+# Import a theme (keep the quotes around the path)
+general.import = [ "~/.config/omarchy/current/theme/alacritty.toml" ]
+
+# -------------------------------------------------
+# Environment variables (single table)
+# -------------------------------------------------
+[env]
+TERM = "xterm-256color"
+# You can add any extra variables here, e.g.:
+# PATH = "/usr/local/bin:$PATH"
+
+# -------------------------------------------------
+# Font configuration
+# -------------------------------------------------
+[font]
+normal = { family = "CaskaydiaMono Nerd Font", style = "Regular" }
+bold   = { family = "CaskaydiaMono Nerd Font", style = "Bold" }
+italic = { family = "CaskaydiaMono Nerd Font", style = "Italic" }
+size   = 9
+
+# -------------------------------------------------
+# Window layout
+# -------------------------------------------------
+[window]
+padding.x = 14
+padding.y = 14
+decorations = "None"
+
+# -------------------------------------------------
+# Keyboard shortcuts
+# -------------------------------------------------
+[keyboard]
+bindings = [
+  { key = "F11", action = "ToggleFullscreen" }
+]
+
+[terminal]
+
+# -------------------------------------------------
+# FastFetch banner on startup
+# -------------------------------------------------
+[terminal.shell]
+program = "/bin/bash"
+args = ["--login", "-c", "fastfetch; exec \"$SHELL\""]
